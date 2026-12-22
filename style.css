@@ -1,0 +1,484 @@
+/* =====================================
+   FOR EDITH — PREMIUM DESIGN
+   ===================================== */
+
+:root {
+    --cream: #f8f4ed;
+    --ivory: #fffdf9;
+    --gold: #b8955b;
+    --gold-light: #d7bd91;
+    --brown: #55483d;
+    --text: #51483f;
+    --muted: #94877b;
+    --border: #e9dfd1;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: var(--sans);
+    overflow-x: hidden;
+}
+
+button {
+    font: inherit;
+}
+
+/* WELCOME SCREEN */
+
+.welcome-screen {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 50% 40%, #fffdf9 0%, #f8f3eb 65%, #eee5d8 100%);
+}
+
+.welcome-content {
+    width: 100%;
+    max-width: 580px;
+    animation: fadeUp 1.2s ease both;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: var(--gold);
+    text-transform: uppercase;
+    line-height: 1.8;
+}
+
+.heart-symbol {
+    font-family: var(--serif);
+    color: var(--gold);
+    font-size: 58px;
+    margin: 35px 0 10px;
+    animation: heartbeat 2s ease-in-out infinite;
+}
+
+.welcome-content h1 {
+    font-family: var(--serif);
+    font-size: clamp(65px, 12vw, 100px);
+    font-weight: 400;
+    color: var(--brown);
+    line-height: 1;
+}
+
+.welcome-content h1 span,
+.hero-section h2 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.welcome-content > p {
+    max-width: 350px;
+    margin: 25px auto 35px;
+    font-size: 14px;
+    line-height: 2;
+    color: var(--muted);
+}
+
+.open-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    padding: 17px 30px;
+    background: var(--brown);
+    color: white;
+    border: 1px solid var(--brown);
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .35s ease;
+}
+
+.open-button span {
+    font-size: 18px;
+}
+
+.open-button:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.welcome-footer {
+    margin-top: 70px;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: var(--muted);
+}
+
+/* MAIN CONTENT */
+
+.main-content[hidden],
+.welcome-screen[hidden] {
+    display: none !important;
+}
+
+.main-content {
+    animation: fadeUp 1s ease both;
+}
+
+/* HEADER */
+
+.site-header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    background: rgba(255, 253, 249, .85);
+}
+
+.logo {
+    font-family: var(--serif);
+    font-size: 25px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: var(--brown);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.header-note {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--muted);
+}
+
+/* HERO */
+
+.hero-section {
+    min-height: 540px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(248,244,237,.75), rgba(248,244,237,.92)),
+        radial-gradient(circle at center, #eadcc8, #f8f4ed 70%);
+}
+
+.hero-section h2 {
+    margin-top: 25px;
+    font-family: var(--serif);
+    font-size: clamp(55px, 10vw, 90px);
+    font-weight: 400;
+    color: var(--brown);
+}
+
+.hero-section > p {
+    max-width: 430px;
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.hero-decoration {
+    margin-top: 35px;
+    font-family: var(--serif);
+    color: var(--gold);
+    font-size: 45px;
+}
+
+/* LETTER */
+
+.letter-section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.letter-section h2,
+.gallery-section h2,
+.music-section h2 {
+    margin: 15px 0 45px;
+    font-family: var(--serif);
+    font-size: clamp(40px, 7vw, 60px);
+    font-weight: 400;
+    color: var(--brown);
+}
+
+.letter-card {
+    max-width: 680px;
+    margin: auto;
+    padding: 55px 55px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 60px rgba(92, 70, 42, .045);
+    text-align: left;
+    position: relative;
+}
+
+.letter-card::before {
+    content: "♡";
+    position: absolute;
+    top: 18px;
+    right: 25px;
+    font-family: var(--serif);
+    font-size: 30px;
+    color: var(--gold-light);
+}
+
+.letter-card p {
+    margin-bottom: 22px;
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.9;
+    color: var(--text);
+}
+
+.letter-card .letter-signature {
+    margin-top: 35px;
+    color: var(--gold);
+    font-style: italic;
+    font-size: 24px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    padding: 100px 0;
+    text-align: center;
+    background: #f0e9df;
+}
+
+.gallery-section h2 {
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 45px;
+}
+
+.photo-gallery {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 20px 8% 35px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: var(--gold-light) transparent;
+}
+
+.photo-gallery img {
+    width: 260px;
+    height: 340px;
+    flex: 0 0 260px;
+    object-fit: cover;
+    scroll-snap-align: center;
+    border: 8px solid var(--ivory);
+    box-shadow: 0 12px 35px rgba(70, 50, 30, .10);
+    transition: transform .4s ease;
+}
+
+.photo-gallery img:hover {
+    transform: translateY(-8px);
+}
+
+/* MUSIC */
+
+.music-section {
+    padding: 110px 20px;
+    text-align: center;
+}
+
+.music-section h2 {
+    margin-bottom: 30px;
+}
+
+.music-button {
+    padding: 17px 35px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--brown);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.music-button:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding: 80px 20px 55px;
+    background: #eee5d9;
+    text-align: center;
+}
+
+.footer-heart {
+    font-family: var(--serif);
+    font-size: 45px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.site-footer h2 {
+    font-family: var(--serif);
+    font-size: 45px;
+    font-weight: 400;
+    color: var(--brown);
+}
+
+.site-footer p {
+    margin: 15px 0 35px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.site-footer > span {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        height: 70px;
+        padding: 0 6%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .header-note {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-section {
+        min-height: 430px;
+        padding: 75px 20px;
+    }
+
+    .letter-section,
+    .music-section {
+        padding: 75px 18px;
+    }
+
+    .letter-card {
+        padding: 45px 25px;
+    }
+
+    .letter-card p {
+        font-size: 18px;
+    }
+
+    .gallery-section {
+        padding: 75px 0;
+    }
+
+    .photo-gallery {
+        padding-left: 7%;
+        gap: 15px;
+    }
+
+    .photo-gallery img {
+        width: 230px;
+        height: 300px;
+        flex-basis: 230px;
+    }
+
+    .site-footer {
+        padding: 65px 20px 45px;
+    }
+
+    .site-footer h2 {
+        font-size: 38px;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* TRANSITIONS ET LECTEUR AUDIO */
+
+.main-content {
+    animation: fadeUp 1s ease both;
+}
+
+.music-button {
+    min-width: 190px;
+}
+
+.music-button:focus-visible,
+.open-button:focus-visible {
+    outline: 3px solid var(--gold-light);
+    outline-offset: 4px;
+}
+
+.photo-gallery img {
+    border-radius: 2px;
+}
